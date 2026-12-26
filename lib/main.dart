@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 void main() {
@@ -111,8 +110,7 @@ class _DashboardPageState extends State<DashboardPage> {
                             decoration: BoxDecoration(
                               borderRadius:
                                   BorderRadius.circular(15),
-                              gradient:
-                                  const LinearGradient(
+                              gradient: const LinearGradient(
                                 colors: [cyan, violet],
                               ),
                             ),
@@ -314,7 +312,7 @@ class _DashboardPageState extends State<DashboardPage> {
                             ),
                             const SizedBox(height: 8),
                             const Text(
-                              'Kamu bisa memilih dan menyalin teks di atas.',
+                              'Pilih dan salin teks caption di atas.',
                               style: TextStyle(
                                 color: Colors.white54,
                                 fontSize: 10,
@@ -339,7 +337,8 @@ class _DashboardPageState extends State<DashboardPage> {
                           runSpacing: 8,
                           children: hashtags.map((tag) {
                             return Container(
-                              padding: const EdgeInsets.symmetric(
+                              padding:
+                                  const EdgeInsets.symmetric(
                                 horizontal: 11,
                                 vertical: 8,
                               ),
@@ -648,4 +647,4 @@ class _CheckLineState extends State<CheckLine> {
         });
       },
       dense: true,
-      contentPadding: EdgeIns
+      contentPadding: EdgeInsets.zer
